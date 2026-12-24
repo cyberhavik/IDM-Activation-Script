@@ -1,4 +1,8 @@
 # IDM Activation Script 📔
+
+> [!NOTE]
+> This project is intended for **educational purposes and system administration testing**. Use it only on systems you are authorized to manage and in accordance with IDM's license terms.
+
 An open-source tool to activate and reset the trial of [Internet Download Manager](https://www.internetdownloadmanager.com/)
 
 # Features
